@@ -1,0 +1,91 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+nav {
+    background-color: lightgreen;
+    padding: 15px;
+}
+
+nav h1 {
+    display: inline;
+    margin-right: 500px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+/* Home */
+.home {
+    background-color: lightgreen;
+    text-align: center;
+    padding: 80px;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+/* Products */
+h2 {
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.card {
+    background-color: lightgreen;
+    padding: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 150px;
+}
+
+/* Contact */
+.contact {
+    background-color: lightgreen;
+    text-align: center;
+    padding: 30px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav h1 {
+        margin-right: 0;
+        display: block;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
